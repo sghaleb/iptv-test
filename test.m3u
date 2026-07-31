@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="BigBuckBunny" tvg-name="Big Buck Bunny" group-title="Movies",Big Buck Bunny (Test File)
+https://samplelib.com/mp4/sample-5s.mp4
+
+#EXTINF:-1 tvg-id="Sintel" tvg-name="Sintel" group-title="Movies",Sintel (Test File)
+https://samplelib.com/mp4/sample-5s-720p.mp4
+
+#EXTINF:-1 tvg-id="TearsOfSteel" tvg-name="Tears of Steel" group-title="Sci-Fi Movies",Tears of Steel (Test File)
+https://samplelib.com/mp4/sample-10s.mp4
